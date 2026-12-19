@@ -1,0 +1,31 @@
+{
+ "brand": "VELOCITY GERMAN",
+ "language": "German",
+ "native_label": "DEUTSCH",
+ "level": "A2",
+ "speaking": "spricht",
+ "listening": "hört zu",
+ "host1": "MARIA",
+ "host2": "LUKAS",
+ "site": "velocitygerman.com",
+ "accent": [
+  255,
+  197,
+  61
+ ],
+ "accent2": [
+  240,
+  72,
+  92
+ ],
+ "text_keys": [
+  "german",
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "de"
+}
